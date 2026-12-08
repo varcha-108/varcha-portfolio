@@ -1088,6 +1088,13 @@ footer{
 .caps{
     margin-top:40px;
 }
+
+   /* Fix 5th project card on mobile */
+.projects-grid .project:nth-child(5) {
+    grid-column: 1 / -1;
+    width: 100%;
+    justify-self: stretch;
+}
    
 }
 @media (min-width:768px){
