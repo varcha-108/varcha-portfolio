@@ -149,7 +149,7 @@ if (projectGrid) {
 const experiences = [
 
     {
-        p: "May 2026 — Jun 2026",
+        p: "Jul 2026 — Aug 2026",
 
         r: "Design & Decor",
 
@@ -159,7 +159,7 @@ const experiences = [
     },
 
     {
-        p: "Jan 2026 — Feb 2026",
+        p: "May 2026 — Jun 2026",
 
         r: "Forext Greens Energy",
 
