@@ -149,23 +149,13 @@ if (projectGrid) {
 const experiences = [
 
     {
-        p: "Jul 2026 — Aug 2026",
+        p: "Jun 2026 — Present",
 
-        r: "Design & Decor",
+        r: "Client Website Projects",
 
-        s: "UX/UI Designer, Freelance",
+        s: "UX/UI Designer",
 
-        b: "Redesigned the UX/UI for a home décor platform, improving navigation and content structure to make product discovery more intuitive. Worked across the full experience—from user flows to high-fidelity screens."
-    },
-
-    {
-        p: "May 2026 — Jun 2026",
-
-        r: "Forext Greens Energy",
-
-        s: "UX/UI Designer, Freelance",
-
-        b: "Designed the end-to-end UX/UI for a renewable energy website from scratch, structuring information architecture and interfaces across multiple services."
+        b: "Worked on website projects across renewable energy, home décor and manufacturing industries. Collaborated with stakeholders, conducted industry research, defined information architecture and user flows, and developed visual directions, UI layouts and design assets while collaborating with developers."
     },
 
     {
